@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Мирориф Ходиев — Data Analyst</title>
-<meta name="description" content="Мирориф Ходиев — аналитик данных: SQL, Power BI, Python. Четыре года в операционном управлении ритейлом (Korzinka), автоматизация процессов и проект Fermam.">
+<meta name="description" content="Мирориф Ходиев, аналитик данных: SQL, Power BI, Python. Очистка данных, дашборды, анализ продаж, операций и KPI.">
 <meta property="og:title" content="Мирориф Ходиев — Data Analyst">
-<meta property="og:description" content="SQL, Power BI, Python. Ритейл-операции изнутри, дашборды и автоматизация.">
-<meta property="og:image" content="https://mirorifxodiyev.github.io/portfolio/assets/img/fermam-desktop.jpg">
-<meta name="theme-color" content="#E9EDF2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#11161E" media="(prefers-color-scheme: dark)">
+<meta property="og:description" content="SQL, Power BI, Python: от сырых выгрузок к решениям.">
+<meta property="og:image" content="https://mirorifxodiyev.github.io/portfolio/assets/img/sales-light.jpg">
+<meta name="theme-color" content="#F5F6F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E141B" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script>
   try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -23,11 +23,11 @@
 
 <header class="top">
   <div class="wrap top__row">
-    <a class="top__name" href="#">Мирориф Ходиев</a>
-    <nav class="top__nav" aria-label="Разделы">
+    <a class="top__name" href="#" data-i18n="name">Мирориф Ходиев</a>
+    <nav class="top__nav" aria-label="Разделы" data-i18n-aria="navAria">
       <a href="#projects" data-i18n="nav.projects">Проекты</a>
+      <a href="#code" data-i18n="nav.code">Код</a>
       <a href="#experience" data-i18n="nav.experience">Опыт</a>
-      <a href="#skills" data-i18n="nav.skills">Навыки</a>
       <a href="#contact" data-i18n="nav.contact">Контакты</a>
     </nav>
     <div class="top__tools">
@@ -48,195 +48,168 @@
 <section class="hero">
   <div class="wrap hero__grid">
     <div class="hero__text">
-      <img class="hero__photo" src="assets/img/photo.jpg" width="96" height="96" alt="Мирориф Ходиев" data-i18n-alt="photoAlt">
-      <h1 class="hero__title" data-i18n="hero.title">Данные начинаются на&nbsp;кассе. Я&nbsp;знаю, как&nbsp;они туда попадают.</h1>
-      <p class="hero__lead" data-i18n="hero.lead">Мирориф Ходиев, аналитик данных. Четыре года в&nbsp;операционном управлении магазинами Korzinka: смены, кассовая дисциплина, KPI, кадровые заявки. Превращаю эти процессы в&nbsp;отчёты, дашборды и&nbsp;работающие инструменты.</p>
-      <p class="hero__goal" data-i18n="hero.goal">Ищу позицию Data Analyst в&nbsp;Korzinka Go.</p>
+      <div class="who">
+        <img src="assets/img/photo.jpg" width="52" height="52" alt="" class="who__photo">
+        <p><strong data-i18n="name">Мирориф Ходиев</strong><br><span data-i18n="role">Data Analyst, BI</span></p>
+      </div>
+      <h1 class="hero__title" data-i18n="hero.title">Нахожу в&nbsp;данных то, что меняет решения.</h1>
+      <p class="hero__lead" data-i18n="hero.lead">Чищу выгрузки, строю модели и&nbsp;дашборды в&nbsp;Power BI, считаю в&nbsp;SQL и&nbsp;Python. Четыре года в&nbsp;операционном управлении ритейлом научили видеть, откуда данные берутся и&nbsp;где они ломаются.</p>
       <div class="hero__cta">
         <a class="btn btn--solid" href="#projects" data-i18n="hero.cta1">Смотреть проекты</a>
-        <a class="btn btn--line" href="CV_Mirorif_Khodiyev_Data_Analyst_Korzinka_Go.pdf" download data-i18n="hero.cta2">Скачать CV (PDF)</a>
+        <a class="btn btn--line" href="CV_Mirorif_Khodiyev_Data_Analyst_Korzinka_Go.pdf" download data-i18n="hero.cta2">Скачать CV</a>
       </div>
     </div>
 
-    <figure class="receipt" aria-label="Краткое резюме в виде кассового чека" data-i18n-aria="receipt.aria">
-      <div class="receipt__paper">
-        <p class="receipt__head"><span data-i18n="receipt.name">ХОДИЕВ М.</span><br><span class="receipt__sub" data-i18n="receipt.sub">чек резюме № 2026</span></p>
-        <dl class="receipt__lines">
-          <div><dt data-i18n="receipt.l1">Ритейл, Korzinka</dt><dd data-i18n="receipt.v1">4+ года</dd></div>
-          <div><dt>SQL / PostgreSQL</dt><dd>✓</dd></div>
-          <div><dt>Power BI: DAX, Power Query</dt><dd>✓</dd></div>
-          <div><dt>Python: pandas, aiogram</dt><dd>✓</dd></div>
-          <div><dt>Excel, 1С:ЗУП</dt><dd>✓</dd></div>
-          <div><dt data-i18n="receipt.l2">Telegram-бот заявок</dt><dd data-i18n="receipt.v2">~300 польз.</dd></div>
-          <div><dt data-i18n="receipt.l3">Fermam, своё приложение</dt><dd>Android + Win</dd></div>
-          <div><dt data-i18n="receipt.l4">Дашборды Power BI</dt><dd>3</dd></div>
-        </dl>
-        <p class="receipt__total"><span data-i18n="receipt.total">ИТОГО</span><strong>Data Analyst</strong></p>
-        <p class="receipt__foot" data-i18n="receipt.foot">Языки: узбекский, русский<br>Ташкент</p>
-        <div class="receipt__barcode" aria-hidden="true"></div>
+    <!-- Interactive cleaning demo -->
+    <figure class="lab" aria-labelledby="lab-cap">
+      <div class="lab__bar">
+        <span class="lab__file">telefon_dukoni.xlsx</span>
+        <span class="lab__state" id="labState" data-i18n="lab.raw">сырые данные</span>
+      </div>
+      <div class="lab__body">
+        <table class="lab__table" id="labTable">
+          <thead><tr><th>#</th><th data-i18n="lab.brand">Бренд</th><th data-i18n="lab.price">Цена, $</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <ol class="lab__log" id="labLog" aria-live="polite"></ol>
+        <div class="lab__chart" id="labChart" hidden>
+          <p class="lab__chartTitle" data-i18n="lab.chart">Средняя цена по бренду, $</p>
+          <div class="lab__bars"></div>
+        </div>
+      </div>
+      <div class="lab__foot">
+        <button type="button" class="btn btn--solid btn--sm" id="labBtn" data-i18n="lab.clean">Очистить данные</button>
+        <figcaption id="lab-cap" data-i18n="lab.cap">Демо: так выглядит первая минута любого анализа.</figcaption>
       </div>
     </figure>
+  </div>
+</section>
+
+<!-- FACTS -->
+<section class="facts">
+  <div class="wrap facts__row">
+    <div><strong>4+</strong><span data-i18n="f1">года в операционном управлении ритейлом</span></div>
+    <div><strong>3</strong><span data-i18n="f2">дашборда Power BI с выводами для бизнеса</span></div>
+    <div><strong>~300</strong><span data-i18n="f3">пользователей бота, который я сделал</span></div>
+    <div><strong>SQL</strong><span data-i18n="f4">PostgreSQL, оконные функции, CTE</span></div>
   </div>
 </section>
 
 <!-- PROJECTS -->
 <section class="section" id="projects">
   <div class="wrap">
-    <h2 class="section__title" data-i18n="projects.title">Проекты</h2>
-    <p class="section__lead" data-i18n="projects.lead">Одно своё приложение, одна автоматизация внутри Korzinka и&nbsp;три аналитических дашборда.</p>
+    <div class="head">
+      <h2 class="head__title" data-i18n="proj.title">Проекты</h2>
+      <p class="head__lead" data-i18n="proj.lead">В каждом: какой был вопрос, что я сделал с данными и что из этого следует.</p>
+    </div>
 
-    <!-- FERMAM -->
-    <article class="feature" aria-labelledby="fermam-title">
-      <div class="feature__head">
-        <p class="tag tag--green" data-i18n="fermam.tag">Своё приложение для Android и Windows</p>
-        <h3 class="feature__title" id="fermam-title" data-i18n="fermam.title">Fermam: учёт фермы, который сам считает экономику</h3>
-        <p class="feature__lead" data-i18n="fermam.lead">Небольшие фермы ведут учёт в&nbsp;тетради: вес бычков, корм, расходы. Из&nbsp;тетради не&nbsp;видно, кто растёт медленно, на&nbsp;сколько дней хватит корма и&nbsp;сколько стоит килограмм привеса. Fermam собирает эти данные каждый день и&nbsp;отвечает на&nbsp;такие вопросы.</p>
-      </div>
-
-      <div class="shots">
-        <figure class="shots__desk">
-          <img src="assets/img/fermam-desktop.jpg" width="1920" height="1009" loading="lazy" alt="Fermam на Windows: поголовье, среднесуточный привес, расходы за месяц, график веса и остаток корма в днях" data-i18n-alt="fermam.alt1">
-        </figure>
-        <figure class="shots__phone"><img src="assets/img/fermam-finance.jpg" width="784" height="1362" loading="lazy" alt="Fermam на Android: расходы за месяц по категориям" data-i18n-alt="fermam.alt2"></figure>
-        <figure class="shots__phone"><img src="assets/img/fermam-forecast.jpg" width="784" height="1362" loading="lazy" alt="Fermam: прогноз веса на 30, 60 и 90 дней по тренду взвешиваний" data-i18n-alt="fermam.alt3"></figure>
-        <figure class="shots__phone"><img src="assets/img/fermam-reports.jpg" width="784" height="1362" loading="lazy" alt="Fermam: выгрузка отчётов в Excel и PDF за месяц" data-i18n-alt="fermam.alt4"></figure>
-      </div>
-      <p class="caption" data-i18n="fermam.caption">Скриншоты на&nbsp;демо-данных. Код проекта закрыт, здесь показана его аналитическая часть.</p>
-
-      <div class="feature__body">
-        <div>
-          <h4 data-i18n="fermam.calcTitle">Что приложение считает</h4>
-          <ul class="calc">
-            <li><b data-i18n="fermam.c1t">Себестоимость 1&nbsp;кг привеса</b><span data-i18n="fermam.c1">дневная стоимость рациона, делённая на&nbsp;среднесуточный привес. Видно, какой рацион выгоднее.</span></li>
-            <li><b data-i18n="fermam.c2t">Рейтинг привеса</b><span data-i18n="fermam.c2">животные с&nbsp;медленным ростом помечаются автоматически.</span></li>
-            <li><b data-i18n="fermam.c3t">Прогноз веса</b><span data-i18n="fermam.c3">линейный тренд по&nbsp;взвешиваниям: вес через 30, 60 и&nbsp;90 дней и&nbsp;дата достижения целевого веса.</span></li>
-            <li><b data-i18n="fermam.c4t">Остаток корма в&nbsp;днях</b><span data-i18n="fermam.c4">склад делится на&nbsp;суточный расход рационов: «беда — на&nbsp;14 дней».</span></li>
-            <li><b data-i18n="fermam.c5t">Расходы, выручка, рентабельность</b><span data-i18n="fermam.c5">по&nbsp;месяцам и&nbsp;категориям, плюс бюджет и&nbsp;отчёты в&nbsp;Excel и&nbsp;PDF.</span></li>
-          </ul>
-        </div>
-        <div>
-          <h4 data-i18n="fermam.howTitle">Как устроены данные</h4>
-          <p data-i18n="fermam.how">Модель данных в&nbsp;PostgreSQL (Supabase): животные, взвешивания, рационы, склад, финансы, ветеринария. Доступ разделён по&nbsp;фермам и&nbsp;ролям: владелец, руководитель, работник, ветеринар, дояр. Приложение работает без интернета и&nbsp;синхронизируется, когда связь появляется.</p>
-          <dl class="facts">
-            <div><dt data-i18n="fermam.f1">платформы</dt><dd>2</dd></div>
-            <div><dt data-i18n="fermam.f2">роли пользователей</dt><dd>5</dd></div>
-            <div><dt data-i18n="fermam.f3">языка интерфейса</dt><dd>3</dd></div>
-            <div><dt data-i18n="fermam.f4">автотестов</dt><dd>586</dd></div>
-          </dl>
-          <ul class="stack"><li>Flutter</li><li>PostgreSQL</li><li>Supabase</li><li>PowerSync</li><li>Firebase</li></ul>
-        </div>
-      </div>
-    </article>
-
-    <!-- BOT -->
-    <article class="case case--bot" aria-labelledby="bot-title">
-      <div class="case__text">
-        <p class="tag" data-i18n="bot.tag">Внедрено в Korzinka</p>
-        <h3 class="case__title" id="bot-title" data-i18n="bot.title">Telegram-бот для заявок сотрудников</h3>
-        <p data-i18n="bot.problem">Заявки на&nbsp;ротацию и&nbsp;кадровые изменения оформлялись на&nbsp;бумаге. Статусы терялись, согласование затягивалось.</p>
-        <p data-i18n="bot.solution">Сделал бота на&nbsp;Python (aiogram): сотрудник подаёт заявку по&nbsp;шагам, она сохраняется в&nbsp;PostgreSQL вместе с&nbsp;историей статусов и&nbsp;сама выгружается в&nbsp;Google Sheets для отчётности.</p>
-        <p data-i18n="bot.result">Бумажные заявки и&nbsp;ручной ввод ушли. Ботом регулярно пользуются около 300 сотрудников компании, в&nbsp;которой работает больше 12&nbsp;000 человек.</p>
-        <ul class="stack"><li>Python</li><li>aiogram</li><li>PostgreSQL</li><li>Google Sheets API</li></ul>
-      </div>
-      <div class="flow" aria-label="Путь заявки" data-i18n-aria="bot.flowAria">
-        <div class="flow__was">
-          <p class="flow__label" data-i18n="bot.was">Было</p>
-          <ol><li data-i18n="bot.w1">Бумажный бланк</li><li data-i18n="bot.w2">Ручная передача</li><li data-i18n="bot.w3">Ручной ввод в таблицу</li></ol>
-        </div>
-        <div class="flow__now">
-          <p class="flow__label" data-i18n="bot.now">Стало</p>
-          <ol><li data-i18n="bot.n1">Заявка в Telegram</li><li data-i18n="bot.n2">Запись в PostgreSQL</li><li data-i18n="bot.n3">Отчёт в Google Sheets</li></ol>
-        </div>
-        <p class="flow__num"><strong>~300</strong> <span data-i18n="bot.users">пользователей</span></p>
-      </div>
-    </article>
-
-    <!-- DASHBOARDS -->
-    <h3 class="subhead" data-i18n="dash.title">Дашборды Power BI</h3>
-
-    <article class="case" aria-labelledby="cash-title">
-      <figure class="case__img">
+    <article class="case" aria-labelledby="cash-t">
+      <figure class="case__fig">
         <img src="assets/img/cash-violations.jpg" width="1314" height="791" loading="lazy" alt="Дашборд кассовых нарушений: 2927 нарушений на 143 млн сум, разрезы по кассирам, месяцам, типу нарушения и номеру кассы" data-i18n-alt="cash.alt">
-        <figcaption data-i18n="cash.cap">Демо-данные, реальные показатели обезличены</figcaption>
+        <figcaption data-i18n="cash.cap">Демо-данные, имена скрыты</figcaption>
       </figure>
-      <div class="case__text">
-        <p class="tag" data-i18n="cash.tag">Ритейл, контроль кассы</p>
-        <h3 class="case__title" id="cash-title" data-i18n="cash.title">Где и какие кассовые нарушения</h3>
-        <dl class="kpis">
+      <div class="case__body">
+        <p class="kicker" data-i18n="cash.tag">Ритейл, контроль кассы</p>
+        <h3 class="case__title" id="cash-t" data-i18n="cash.title">Где и какие кассовые нарушения</h3>
+        <dl class="qa">
+          <div><dt data-i18n="q">Вопрос</dt><dd data-i18n="cash.q">Где, у каких кассиров и какого типа возникают нарушения и сколько они стоят?</dd></div>
+          <div><dt data-i18n="d">Сделал</dt><dd data-i18n="cash.d">Очистил выгрузки в Power Query, посчитал доли и ранги на DAX, сделал срезы по типу, кассиру, месяцу и кассе.</dd></div>
+          <div><dt data-i18n="r">Нашёл</dt><dd data-i18n="cash.r">67% нарушений — «не пробил товар», основная масса на кассах №1–8 с пиком на №4. Вместо сплошных проверок — адресный список касс и сотрудников.</dd></div>
+        </dl>
+        <dl class="kpi">
           <div><dd>2&nbsp;927</dd><dt data-i18n="cash.k1">нарушений</dt></div>
           <div><dd data-i18n="cash.k2v">143&nbsp;млн</dd><dt data-i18n="cash.k2">сум ущерба</dt></div>
           <div><dd>534</dd><dt data-i18n="cash.k3">кассира</dt></div>
         </dl>
-        <p data-i18n="cash.text">Две трети нарушений (67%) — «не&nbsp;пробил товар». Основная масса приходится на&nbsp;кассы №1–8 с&nbsp;пиком на&nbsp;кассе №4, у&nbsp;топ-кассиров больше 60 случаев на&nbsp;человека. Вместо сплошных проверок супервайзер получает адресный список касс и&nbsp;сотрудников.</p>
-        <details>
-          <summary data-i18n="more">Как сделано</summary>
-          <p data-i18n="cash.more">Выгрузки очищены в&nbsp;Power Query, доли и&nbsp;ранги нарушений посчитаны на&nbsp;DAX. Срезы: тип нарушения, кассир, месяц, номер кассы. Структура: «не&nbsp;пробил товар» 67,17%, пересорт 20,77%, пробил лишний товар 12,06%.</p>
-        </details>
-        <ul class="stack"><li>Power BI</li><li>DAX</li><li>Power Query</li></ul>
+        <ul class="tags"><li>Power BI</li><li>DAX</li><li>Power Query</li></ul>
       </div>
     </article>
 
-    <article class="case case--flip" aria-labelledby="sales-title">
-      <figure class="case__img">
-        <img src="assets/img/sales-dark.jpg" width="1280" height="716" loading="lazy" alt="Дашборд продаж: выручка 2,44 млн долларов, 1645 продаж, разрезы по категориям, месяцам, каналам и топ-5 клиентов" data-i18n-alt="sales.alt">
+    <article class="case case--flip" aria-labelledby="sales-t">
+      <figure class="case__fig">
+        <img src="assets/img/sales-light.jpg" width="1280" height="722" loading="lazy" alt="Дашборд продаж: выручка 2,44 млн долларов, 1645 продаж, разрезы по категориям, месяцам, каналам и топ-5 клиентов" data-i18n-alt="sales.alt">
         <figcaption data-i18n="sales.cap">Демо-данные, публичный датасет</figcaption>
       </figure>
-      <div class="case__text">
-        <p class="tag" data-i18n="sales.tag">Продажи</p>
-        <h3 class="case__title" id="sales-title" data-i18n="sales.title">Откуда берётся выручка</h3>
-        <dl class="kpis">
+      <div class="case__body">
+        <p class="kicker" data-i18n="sales.tag">Продажи</p>
+        <h3 class="case__title" id="sales-t" data-i18n="sales.title">Откуда берётся выручка</h3>
+        <dl class="qa">
+          <div><dt data-i18n="q">Вопрос</dt><dd data-i18n="sales.q">Какие категории, каналы, месяцы и клиенты делают выручку и насколько бизнес зависит от одного из них?</dd></div>
+          <div><dt data-i18n="d">Сделал</dt><dd data-i18n="sales.d">Модель данных и DAX-меры, разрезы по категории, месяцу, каналу и топ-5 клиентам, тёмная и светлая версии отчёта.</dd></div>
+          <div><dt data-i18n="r">Нашёл</dt><dd data-i18n="sales.r">Электроника даёт около двух третей выручки — главный риск ассортимента. Каналы сбалансированы (34/34/32%), сентябрьский провал (~$149K против ~$242K в феврале) оцифрован для промо-плана.</dd></div>
+        </dl>
+        <dl class="kpi">
           <div><dd>$2,44M</dd><dt data-i18n="sales.k1">выручка</dt></div>
           <div><dd>1&nbsp;645</dd><dt data-i18n="sales.k2">продаж</dt></div>
           <div><dd>157</dd><dt data-i18n="sales.k3">клиентов</dt></div>
         </dl>
-        <p data-i18n="sales.text">Электроника даёт около $1,6M, две трети выручки: это главный риск ассортимента. Каналы сбалансированы (34% / 34% / 32%), сильной зависимости от&nbsp;одного клиента нет. Сентябрьский провал (~$149K против пика ~$242K в&nbsp;феврале) оцифрован для промо-плана.</p>
-        <details>
-          <summary data-i18n="more">Как сделано</summary>
-          <p data-i18n="sales.more">Очистка таблиц в&nbsp;Power Query, модель данных и&nbsp;DAX-меры. Разрезы: категория, месяц, канал (Online, Retail, Corporate), топ-5 клиентов. Средний чек $1,48K. Отчёт в&nbsp;тёмной и&nbsp;светлой темах.</p>
-          <img src="assets/img/sales-light.jpg" width="1280" height="722" loading="lazy" alt="Светлая версия дашборда продаж" data-i18n-alt="sales.alt2">
-        </details>
-        <ul class="stack"><li>Power BI</li><li>DAX</li><li>Power Query</li></ul>
+        <ul class="tags"><li>Power BI</li><li>DAX</li><li>Power Query</li></ul>
       </div>
     </article>
 
-    <article class="case" aria-labelledby="clinic-title">
-      <figure class="case__img">
+    <article class="case" aria-labelledby="clinic-t">
+      <figure class="case__fig">
         <img src="assets/img/clinic-overview.jpg" width="1280" height="680" loading="lazy" alt="Дашборд сети клиник: 2200 визитов, среднее ожидание 20,9 минуты, удовлетворённость 3,85 из 5" data-i18n-alt="clinic.alt">
         <figcaption data-i18n="clinic.cap">Демо-данные, три страницы на одной модели</figcaption>
       </figure>
-      <div class="case__text">
-        <p class="tag" data-i18n="clinic.tag">Здравоохранение</p>
-        <h3 class="case__title" id="clinic-title" data-i18n="clinic.title">Почему пациенты ждут в&nbsp;очереди</h3>
-        <dl class="kpis">
-          <div><dd>2&nbsp;200</dd><dt data-i18n="clinic.k1">визитов</dt></div>
-          <div><dd data-i18n="clinic.k2v">20,9&nbsp;мин</dd><dt data-i18n="clinic.k2">среднее ожидание</dt></div>
-          <div><dd>3,85</dd><dt data-i18n="clinic.k3">удовлетворённость из 5</dt></div>
+      <div class="case__body">
+        <p class="kicker" data-i18n="clinic.tag">Здравоохранение</p>
+        <h3 class="case__title" id="clinic-t" data-i18n="clinic.title">Почему пациенты ждут в&nbsp;очереди</h3>
+        <dl class="qa">
+          <div><dt data-i18n="q">Вопрос</dt><dd data-i18n="clinic.q">Где сеть теряет время пациентов и кто формирует основной спрос?</dd></div>
+          <div><dt data-i18n="d">Сделал</dt><dd data-i18n="clinic.d">Единая модель и DAX-меры для трёх уровней: руководство, операции, пациенты и финансы. Сквозные фильтры по дате, городу, отделению и демографии.</dd></div>
+          <div><dt data-i18n="r">Нашёл</dt><dd data-i18n="clinic.r">Ожидание ~21 минута во всех шести отделениях: проблема в записи и расписании всей сети, а не в одном отделении. Самая большая группа — 65+ (621 визит).</dd></div>
         </dl>
-        <p data-i18n="clinic.text">Ожидание одинаковое во&nbsp;всех шести отделениях, около 21 минуты. Значит, проблема не&nbsp;в&nbsp;одном отделении, а&nbsp;в&nbsp;записи и&nbsp;расписании всей сети. Самая большая группа пациентов — 65+ (621 визит), под неё и&nbsp;стоит планировать мощности.</p>
-        <details>
-          <summary data-i18n="more">Как сделано</summary>
-          <p data-i18n="clinic.more">Единая модель данных и&nbsp;DAX-меры для трёх уровней: обзор для руководства, операционный анализ, пациенты и&nbsp;финансы. Сквозные фильтры по&nbsp;дате, городу, отделению и&nbsp;демографии.</p>
-          <div class="pair">
-            <img src="assets/img/clinic-operations.jpg" width="1280" height="659" loading="lazy" alt="Операционный анализ: ожидание по отделениям, рейтинг врачей, визиты по часам" data-i18n-alt="clinic.alt2">
-            <img src="assets/img/clinic-patients.jpg" width="1280" height="695" loading="lazy" alt="Пациенты и финансы: пол, возраст, страховщики, стоимость по отделениям" data-i18n-alt="clinic.alt3">
-          </div>
-        </details>
-        <ul class="stack"><li>Power BI</li><li>DAX</li></ul>
+        <dl class="kpi">
+          <div><dd>2&nbsp;200</dd><dt data-i18n="clinic.k1">визитов</dt></div>
+          <div><dd data-i18n="clinic.k2v">20,9&nbsp;мин</dd><dt data-i18n="clinic.k2">ожидание</dt></div>
+          <div><dd>3,85</dd><dt data-i18n="clinic.k3">оценка из 5</dt></div>
+        </dl>
+        <ul class="tags"><li>Power BI</li><li>DAX</li></ul>
       </div>
     </article>
+
+    <div class="duo">
+      <article class="mini" aria-labelledby="fermam-t">
+        <div class="mini__head">
+          <img src="assets/img/fermam-logo.png" width="64" height="64" alt="Fermam" class="mini__logo">
+          <div>
+            <p class="kicker" data-i18n="fermam.tag">Приложение, аналитическая часть</p>
+            <h3 class="mini__title" id="fermam-t" data-i18n="fermam.title">Fermam: экономика фермы</h3>
+          </div>
+        </div>
+        <img src="assets/img/fermam-desktop.jpg" width="1920" height="1009" loading="lazy" alt="Fermam: поголовье, привес, расходы, график веса и остаток корма" data-i18n-alt="fermam.alt" class="mini__img">
+        <ul class="calc">
+          <li data-i18n="fermam.c1">Себестоимость 1 кг привеса: стоимость рациона в день ÷ суточный привес</li>
+          <li data-i18n="fermam.c2">Прогноз веса на 30/60/90 дней по линейному тренду взвешиваний</li>
+          <li data-i18n="fermam.c3">Остаток корма в днях, расходы, рентабельность, отчёты в Excel и PDF</li>
+        </ul>
+      </article>
+      <article class="mini" aria-labelledby="bot-t">
+        <p class="kicker" data-i18n="bot.tag">Автоматизация в ритейле</p>
+        <h3 class="mini__title" id="bot-t" data-i18n="bot.title">Telegram-бот для заявок сотрудников</h3>
+        <p data-i18n="bot.text">Бумажные заявки на ротацию заменил бот на Python (aiogram): заявка по шагам, запись в PostgreSQL с историей статусов и автоматическая выгрузка в Google Sheets для отчётности.</p>
+        <div class="flow" aria-hidden="true">
+          <span data-i18n="bot.s1">Telegram</span><i></i><span>PostgreSQL</span><i></i><span>Google Sheets</span>
+        </div>
+        <p class="mini__num"><strong>~300</strong> <span data-i18n="bot.users">сотрудников пользуются регулярно</span></p>
+        <ul class="tags"><li>Python</li><li>aiogram</li><li>PostgreSQL</li><li>Google Sheets API</li></ul>
+      </article>
+    </div>
   </div>
 </section>
 
 <!-- CODE -->
 <section class="section section--tint" id="code">
   <div class="wrap">
-    <h2 class="section__title" data-i18n="code.title">SQL и Python в работе</h2>
-    <p class="section__lead" data-i18n="code.lead">Два типичных куска: доля категории в&nbsp;выручке через оконную функцию и&nbsp;очистка таблицы в&nbsp;pandas.</p>
+    <div class="head">
+      <h2 class="head__title" data-i18n="code.title">SQL и Python в работе</h2>
+      <p class="head__lead" data-i18n="code.lead">Доля категории в выручке через оконную функцию и очистка таблицы в pandas — та же, что в демо наверху.</p>
+    </div>
     <div class="code">
       <figure>
         <figcaption>revenue_by_category.sql</figcaption>
-<pre><code><span class="c">-- Выручка и доля каждой категории (PostgreSQL)</span>
-<span class="k">SELECT</span>
+<pre><code><span class="k">SELECT</span>
   category,
   <span class="k">SUM</span>(sales_amount) <span class="k">AS</span> revenue,
   <span class="k">ROUND</span>(100.0 * <span class="k">SUM</span>(sales_amount)
@@ -251,61 +224,62 @@
 <pre><code><span class="k">import</span> pandas <span class="k">as</span> pd
 
 df = pd.read_excel(<span class="s">'telefon_dukoni.xlsx'</span>)
-
-<span class="c"># Пропуски в цене → медиана, бренды → единый формат</span>
-price = <span class="s">'Narxi ($)'</span>
-df[price] = df[price].fillna(df[price].median())
 df[<span class="s">'Brend'</span>] = df[<span class="s">'Brend'</span>].str.strip().str.title()
+df = df.drop_duplicates()
 
-summary = (df.groupby(<span class="s">'Brend'</span>)[price]
-             .agg([<span class="s">'count'</span>, <span class="s">'mean'</span>]))</code></pre>
+price = <span class="s">'Narxi ($)'</span>
+df[price] = df[price].fillna(
+    df.groupby(<span class="s">'Brend'</span>)[price].transform(<span class="s">'median'</span>))
+
+q1, q3 = df[price].quantile([.25, .75])
+iqr = q3 - q1
+df = df[df[price].between(q1 - 1.5*iqr, q3 + 1.5*iqr)]</code></pre>
       </figure>
     </div>
   </div>
 </section>
 
-<!-- EXPERIENCE -->
+<!-- EXPERIENCE + SKILLS -->
 <section class="section" id="experience">
   <div class="wrap two">
     <div>
-      <h2 class="section__title" data-i18n="exp.title">Опыт</h2>
+      <h2 class="head__title" data-i18n="exp.title">Опыт</h2>
       <div class="job">
         <p class="job__when" data-i18n="exp.when">2022 — сейчас</p>
         <h3 class="job__where">Korzinka</h3>
         <p class="job__role" data-i18n="exp.role">Супервайзер, операционное управление магазином</p>
         <ul>
-          <li data-i18n="exp.d1">Руковожу командой и&nbsp;операционными процессами магазина.</li>
-          <li data-i18n="exp.d2">Контролирую операционные показатели и&nbsp;кассовую дисциплину, разбираю данные по&nbsp;процессам.</li>
-          <li data-i18n="exp.d3">Сделал и&nbsp;поддерживаю внутренний Telegram-бот для заявок сотрудников.</li>
+          <li data-i18n="exp.d1">Руковожу командой и операционными процессами магазина.</li>
+          <li data-i18n="exp.d2">Контролирую операционные показатели и кассовую дисциплину, разбираю данные по процессам.</li>
+          <li data-i18n="exp.d3">Сделал и поддерживаю внутренний Telegram-бот для заявок сотрудников.</li>
         </ul>
       </div>
       <div class="job">
         <p class="job__when">2023 — 2027</p>
-        <h3 class="job__where" data-i18n="edu.where">Ташкентский институт текстильной и&nbsp;лёгкой промышленности</h3>
+        <h3 class="job__where" data-i18n="edu.where">Ташкентский институт текстильной и лёгкой промышленности</h3>
         <p class="job__role" data-i18n="edu.role">Экономический факультет, обучение продолжается</p>
       </div>
     </div>
-
-    <div id="skills">
-      <h2 class="section__title" data-i18n="skills.title">Навыки</h2>
-      <dl class="skills">
-        <div><dt>SQL</dt><dd data-i18n="skills.sql">PostgreSQL: JOIN, подзапросы, CTE, оконные функции, агрегации</dd></div>
-        <div><dt>Power BI</dt><dd data-i18n="skills.bi">DAX, Power Query, модель данных, KPI-дашборды</dd></div>
-        <div><dt>Python</dt><dd data-i18n="skills.py">pandas, очистка и&nbsp;анализ данных, Telegram-боты (aiogram), Google Sheets API</dd></div>
-        <div><dt>Excel</dt><dd data-i18n="skills.xl">сводные таблицы, XLOOKUP, регулярная отчётность</dd></div>
-        <div><dt>1С:ЗУП</dt><dd data-i18n="skills.zup">кадровые выгрузки, Predtabel</dd></div>
-        <div><dt data-i18n="skills.domT">Домен</dt><dd data-i18n="skills.dom">розничная торговля, операционные KPI, контроль кассовой дисциплины</dd></div>
-      </dl>
+    <div>
+      <h2 class="head__title" data-i18n="skills.title">Навыки</h2>
+      <ul class="skills">
+        <li><b>SQL</b><span data-i18n="skills.sql">PostgreSQL: JOIN, подзапросы, CTE, оконные функции, агрегации</span></li>
+        <li><b>Power BI</b><span data-i18n="skills.bi">DAX, Power Query, модель данных, KPI-дашборды</span></li>
+        <li><b>Python</b><span data-i18n="skills.py">pandas, очистка и анализ данных, автоматизация, Telegram-боты</span></li>
+        <li><b>Excel</b><span data-i18n="skills.xl">сводные таблицы, XLOOKUP, регулярная отчётность</span></li>
+        <li><b data-i18n="skills.statT">Статистика</b><span data-i18n="skills.stat">медиана, квартили и IQR, тренды, доли и ранги</span></li>
+        <li><b data-i18n="skills.domT">Домен</b><span data-i18n="skills.dom">ритейл, операционные KPI, кассовая дисциплина, кадровые данные (1С:ЗУП)</span></li>
+      </ul>
     </div>
   </div>
 </section>
 
 <!-- CONTACT -->
-<section class="section section--ink" id="contact">
-  <div class="wrap contact">
+<section class="section contact" id="contact">
+  <div class="wrap contact__grid">
     <div>
-      <h2 class="section__title" data-i18n="contact.title">Обсудим задачу</h2>
-      <p class="section__lead" data-i18n="contact.lead">Быстрее всего отвечаю в&nbsp;Telegram.</p>
+      <h2 class="contact__title" data-i18n="contact.title">Есть данные, в которых надо разобраться?</h2>
+      <p class="contact__lead" data-i18n="contact.lead">Быстрее всего отвечаю в Telegram.</p>
       <a class="btn btn--solid" href="https://t.me/KhodiyevMirorif" data-i18n="contact.cta">Написать в Telegram</a>
     </div>
     <ul class="links">
@@ -318,12 +292,9 @@ summary = (df.groupby(<span class="s">'Brend'</span>)[price]
     </ul>
   </div>
 </section>
-
 </main>
 
-<footer class="foot">
-  <div class="wrap"><p>© 2026 Мирориф Ходиев</p></div>
-</footer>
+<footer class="foot"><div class="wrap"><p>© 2026 <span data-i18n="name">Мирориф Ходиев</span></p></div></footer>
 
 <script src="i18n.js"></script>
 <script src="main.js"></script>
